@@ -1,0 +1,28 @@
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["rustzh project"]
+license = "MIT"
+
+[workspace.dependencies]
+zh-span = { path = "crates/zh-span" }
+zh-diag = { path = "crates/zh-diag" }
+zh-lexer = { path = "crates/zh-lexer" }
+zh-ast = { path = "crates/zh-ast" }
+zh-parser = { path = "crates/zh-parser" }
+zh-hir = { path = "crates/zh-hir" }
+zh-resolve = { path = "crates/zh-resolve" }
+zh-types = { path = "crates/zh-types" }
+zh-typeck = { path = "crates/zh-typeck" }
+zh-mir = { path = "crates/zh-mir" }
+zh-borrowck = { path = "crates/zh-borrowck" }
+zh-interp = { path = "crates/zh-interp" }
+zh-codegen-c = { path = "crates/zh-codegen-c" }
+zh-driver = { path = "crates/zh-driver" }
+
+[profile.release]
+opt-level = 2
