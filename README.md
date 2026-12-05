@@ -4,7 +4,7 @@
 
 ## 这是什么
 
-`rustzh` 是一个**从零手写**的 Rust 子集编译器。词法分析、递归下降 + Pratt 解析、
+`rustzh` 是一个 Rust 子集编译器。词法分析、递归下降 + Pratt 解析、
 HIR 降级、名称解析、HM 风格类型合一、借用检查、MIR 降级、解释执行、C99 代码生成——
 每一层都是本项目自己写的，没有借助 `syn`、`nom`、`chumsky` 之类的现成前端框架，
 也没有链接 `rustc`。整个 workspace 只有本项目自己的 crate，`[dependencies]` 里没有
